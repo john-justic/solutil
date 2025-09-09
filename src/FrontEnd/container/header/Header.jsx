@@ -17,8 +17,9 @@ export const Header = () => {
 
   return (
     <div className={headerStyles.container}>
+      <div className={headerStyles['header-animated-bg']}></div>
       <div className={headerStyles.title}>
-        <h1>Services at the Doorstep</h1>
+        <h1 className={headerStyles['solutil-gradient']}>Solutil</h1>
         <h5>We Focus on Customer Satisfaction</h5>
       </div>
 

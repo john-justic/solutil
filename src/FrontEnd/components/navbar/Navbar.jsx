@@ -30,9 +30,6 @@ export const Navbar = () => {
 
   return (
     <div className={navbarStyles.navbar}>
-      <div className={navbarStyles.navbar_links_logo}>
-        <img src={logo} alt="logo" />
-      </div>
 
       <div className={navbarStyles.navbar_links}>
         <div className={navbarStyles.navbar_links_container}>

@@ -42,37 +42,7 @@ export const Footer = () => {
               </li>
             </ul>
           </div>
-          <div className={footerStyles.footer_col}>
-            <h5>Services</h5>
-            <ul>
-              <li>
-                <Link to="/categories/appliance_repair"> Appliance Repair</Link>
-              </li>
-              <li>
-                <Link to="/categories/electrician">Electrician</Link>
-              </li>
-              <li>
-                <Link to="/categories/plumbing">Plumbing</Link>
-              </li>
-              <li>
-                <Link to="/categories/house_cleaning"> House Cleaning</Link>
-              </li>
-              <li>
-                <Link to="/categories/beauty_and_spa"> Beauty and Spa</Link>
-              </li>
-              <li>
-                <Link to="/categories/online_instructor">
-                  Online Instructor
-                </Link>
-              </li>
-              <li>
-                <Link to="/categories/event_management"> Event Management</Link>
-              </li>
-              <li>
-                <Link to="/categories/business"> Business</Link>
-              </li>
-            </ul>
-          </div>
+
           <div className={footerStyles.footer_col}>
             <h5>follow us</h5>
             <div className={footerStyles.social_links}>

@@ -13,17 +13,17 @@
     #cacffa 65.69%
   );
 
-  --primary-color: #1d2130;
-  --container-bg-color: #e0e4fc;
-  --icon-color: #6b7cff;
 
-  --color-bg: #040c18;
-  --color-footer: #031b34;
-  --color-blog: #042c54;
-  --color-text: #81afdd;
-  --color-subtext: #ff8a71;
-  --box-shadow: rgb(38, 57, 77) 0px 20px 30px -10px;
-  --secondry-box-shadow: rgba(60, 64, 67, 0.3) 0px 1px 2px 0px,
-    rgba(60, 64, 67, 0.15) 0px 2px 6px 2px;
+  --primary-color: #fff;
+  --container-bg-color: #181818;
+  --icon-color: #ff9100;
+  --color-bg: #000;
+  --color-footer: #181818;
+  --color-blog: #222;
+  --color-text: #fff;
+  --color-subtext: #ff9100;
+  --accent-orange: #ff9100;
+  --box-shadow: 0 4px 24px 0 rgba(255,145,0,0.15);
+  --secondry-box-shadow: 0 2px 8px 0 rgba(255,145,0,0.10);
   --border-radius: 6px;
 }

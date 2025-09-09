@@ -1,5 +1,6 @@
 html {
   font-size: 10px;
+  background: #000;
 }
 * {
   box-sizing: border-box;
@@ -7,7 +8,7 @@ html {
   margin: 0;
   scroll-behavior: smooth;
   font-family: var(--font-family);
-  color: #1d2130;
+  color: var(--color-text);
 }
 
 a {
@@ -22,6 +23,7 @@ h1 {
   font-weight: 700;
   font-size: 7rem;
   line-height: 9rem;
+  color: var(--color-text);
 }
 
 h2 {
@@ -29,6 +31,7 @@ h2 {
   font-weight: 700;
   font-size: 4rem;
   margin-bottom: 1rem;
+  color: var(--color-text);
 }
 h3 {
   font-style: normal;
@@ -36,12 +39,12 @@ h3 {
   font-size: 2.6rem;
   margin-bottom: 1rem;
   letter-spacing: 1px;
+  color: var(--color-text);
 }
 
 h4 {
   text-align: center;
-  background-color: black;
-  background: linear-gradient(53.94deg, #373fff 15.02%, #3acaf8 82.83%);
+  background: var(--gradient-text);
   background-clip: text;
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
@@ -55,11 +58,13 @@ h5 {
   font-weight: 400;
   font-size: 2.5rem;
   opacity: 0.9;
+  color: var(--color-text);
 }
 p {
   line-height: 1.7em;
   position: relative;
   font-size: 18px;
+  color: var(--color-text);
 }
 
 .button {

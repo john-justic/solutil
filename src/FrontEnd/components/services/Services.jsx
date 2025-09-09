@@ -33,7 +33,7 @@ export const Services = (props) => {
                     servicesStyles.services_container_content_item_label
                   }
                 >
-                  <GoPrimitiveDot fill="#6b7cff" size={20} />
+                  <GoPrimitiveDot fill="#ff9100" size={20} />
                   <p>{item.desc}</p>
                 </div>
               </Link>

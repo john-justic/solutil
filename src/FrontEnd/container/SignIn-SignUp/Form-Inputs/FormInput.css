@@ -8,13 +8,23 @@
 .FormInputInput {
   padding: 15px;
   margin: 10px 0px;
-  border-radius: 5px;
-  border: 1px solid white;
+  border-radius: 6px;
+  border: 2px solid var(--accent-orange);
+  background: #222;
+  color: #fff;
+  font-size: 1.1rem;
+  transition: border 0.3s;
+}
+.FormInputInput:focus {
+  border: 2px solid #ffb347;
+  outline: none;
 }
 
 .FormInputLabel {
-  font-size: 12px;
-  color: var(--primary-color);
+  font-size: 13px;
+  color: #fff;
+  font-weight: 600;
+  margin-bottom: 0.2rem;
 }
 
 .FormInputSpan {

@@ -30,22 +30,22 @@ export const testimonials = [
     {
         id: 'testimonial_1',
         swiperId: 'SwiperTestimonial_1',
-        name: 'Prashant',
+        name: 'Stanley',
         comment: 'Very good service, very friendly and professional. They are polite and highly skilled I recommend them to anyone.',
         avatar: avatar1
     },
     {
         id: 'testimonial_2',
         swiperId: 'SwiperTestimonial_2',
-        name: 'Yash',
-        comment: 'Fast and friendly service.Professionals here are very skilled and serious about their work. I recommend them to anyone.',
+        name: 'John',
+        comment: 'Fast and friendly service. Professionals here are very skilled and serious about their work. I recommend them to anyone.',
         avatar: avatar2
     },
     {
         id: 'testimonial_3',
         swiperId: 'SwiperTestimonial_3',
-        name: 'Rajesh',
-        comment: 'super fast service. They reached at the door at very next day I ordered it. I Highly recommend them to anyone.',
+        name: 'Andrew',
+        comment: 'Super fast service. They reached at the door the very next day I ordered it. I highly recommend them to anyone.',
         avatar: avatar3
     }
 ]

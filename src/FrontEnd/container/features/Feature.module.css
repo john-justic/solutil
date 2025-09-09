@@ -13,6 +13,17 @@
   justify-content: space-around;
   padding: 3rem;
 }
+  .feature_container {
+    margin: 2rem;
+    background-color: #181818;
+    width: 90vw;
+    border-radius: var(--border-radius);
+    box-shadow: var(--box-shadow);
+    display: flex;
+    justify-content: space-around;
+    padding: 3rem;
+    color: var(--color-text);
+  }
 
 .feature_item {
   margin: 2rem;

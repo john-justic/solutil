@@ -41,30 +41,4 @@ export const categoriesData = [
         img: house_cleaning,
         desc: 'House Cleaning',
     },
-
-    {
-        id: "makeup_artist",
-        icon_img: makeup_artist_icon,
-        img: makeup_artist,
-        desc: 'Beauty and Spa',
-    },
-    {
-        id: "online_instructor",
-        icon_img: instructor_icon,
-        img: online_instructor,
-        desc: 'Online Instructor',
-    },
-    {
-        id: "event_management",
-        icon_img: event_management_icon,
-        img: event_management,
-        desc: 'Manage Events',
-    },
-    {
-        id: "business",
-        icon_img: business_icon,
-        img: business,
-        desc: 'Business',
-    },
-
 ]
