@@ -1,7 +1,79 @@
 .container {
   width: 90%;
+  max-width: 420px;
+  margin: 32px auto;
+  background: #181818;
+  border-radius: 16px;
+  box-shadow: 0 4px 24px rgba(0,0,0,0.12);
+  padding: 32px 24px 24px 24px;
   display: flex;
   flex-direction: column;
   justify-content: flex-start;
   align-items: center;
+  color: #fff;
+}
+
+.container h2 {
+  color: #ff8800;
+  margin-bottom: 24px;
+  font-size: 2rem;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.container label {
+  display: block;
+  margin-bottom: 6px;
+  color: #fff;
+  font-weight: 500;
+}
+
+.container input[type="tel"],
+.container input[type="number"] {
+  width: 100%;
+  padding: 10px 12px;
+  border-radius: 6px;
+  border: 1px solid #333;
+  background: #222;
+  color: #fff;
+  font-size: 1rem;
+  margin-bottom: 12px;
+  transition: border 0.2s;
+}
+.container input[type="tel"]:focus,
+.container input[type="number"]:focus {
+  border: 1.5px solid #ff8800;
+  outline: none;
+}
+
+.container button[type="submit"] {
+  width: 100%;
+  padding: 12px 0;
+  background: linear-gradient(90deg, #ff8800 60%, #ffb347 100%);
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  font-size: 1.1rem;
+  font-weight: 700;
+  letter-spacing: 1px;
+  cursor: pointer;
+  box-shadow: 0 2px 8px rgba(255,136,0,0.08);
+  margin-top: 8px;
+  transition: background 0.2s, box-shadow 0.2s;
+}
+.container button[type="submit"]:hover {
+  background: linear-gradient(90deg, #ffb347 0%, #ff8800 100%);
+  box-shadow: 0 4px 16px rgba(255,136,0,0.15);
+}
+
+.container .status {
+  margin-top: 18px;
+  font-size: 1rem;
+  font-weight: 500;
+}
+.container .status.error {
+  color: #ff4d4f;
+}
+.container .status.success {
+  color: #00e676;
 }

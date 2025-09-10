@@ -1,7 +1,16 @@
+:root {
+  --color-bg: #000000;
+  --color-accent: #ff8800;
+  --color-text: #ffffff;
+  --gradient-text: linear-gradient(90deg, #ff8800 0%, #fff 100%);
+  --font-family: 'Roboto', Arial, sans-serif;
+}
+
 html {
   font-size: 10px;
-  background: #000;
+  background: var(--color-bg);
 }
+
 * {
   box-sizing: border-box;
   padding: 0;
@@ -13,8 +22,12 @@ html {
 
 a {
   cursor: pointer;
-  color: unset;
+  color: var(--color-accent);
   text-decoration: none;
+  transition: color 0.2s;
+}
+a:hover {
+  color: #fff;
 }
 
 h1 {
@@ -24,6 +37,10 @@ h1 {
   font-size: 7rem;
   line-height: 9rem;
   color: var(--color-text);
+  background: var(--gradient-text);
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
 }
 
 h2 {
@@ -31,7 +48,7 @@ h2 {
   font-weight: 700;
   font-size: 4rem;
   margin-bottom: 1rem;
-  color: var(--color-text);
+  color: var(--color-accent);
 }
 h3 {
   font-style: normal;
@@ -39,7 +56,7 @@ h3 {
   font-size: 2.6rem;
   margin-bottom: 1rem;
   letter-spacing: 1px;
-  color: var(--color-text);
+  color: var(--color-accent);
 }
 
 h4 {
