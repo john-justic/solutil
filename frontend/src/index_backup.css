@@ -1,0 +1,47 @@
+@import url("https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap");
+
+:root {
+  --font-family: Roboto, "Manrope", sans-serif;
+  
+  --primary-color: #082f49;
+  --container-bg-color: #002d52;
+  --color-bg: #0f172a;
+  --color-footer: #002d52;
+  --color-blog: #002d52;
+  
+  --color-text: #ff9500;
+  --color-subtext: #ff9500;
+  
+  --icon-color: #ff9500;
+  --border-color: #ff9500;
+  --hover-color: #ff9500;
+  
+  --box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.15);
+  --box-shadow-hover: 0 12px 40px 0 rgba(31, 38, 135, 0.25);
+  --secondry-box-shadow: 0 4px 16px 0 rgba(31, 38, 135, 0.15);
+  --text-shadow: 0 2px 8px rgba(255, 255, 255, 0.15);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-family);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background: var(--color-bg);
+  color: var(--color-text);
+}
+
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New', monospace;
+}
+
+.app {
+  min-height: 100vh;
+  background: var(--color-bg);
+}
